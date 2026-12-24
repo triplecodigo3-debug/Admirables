@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sophie Scholl</title>
+    <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("theme");
+        if (savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        } else if (savedTheme === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (e) {}
+    })();
+  </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="bottom-nav" aria-label="Navegación inferior">
+
+            <a href="index.html" class="bottom-nav__btn" aria-label="Inicio">
+                <svg class="bottom-nav__icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 10.5L12 3l9 7.5" />
+                    <path d="M5 9.5V20h14V9.5" />
+                </svg>
+            </a>
+
+            <button type="button" id="theme-toggle" class="bottom-nav__btn" aria-label="Cambiar modo"
+                aria-pressed="false">
+                <svg class="bottom-nav__icon icon-sun" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4" />
+                    <path
+                        d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                </svg>
+
+                <svg class="bottom-nav__icon icon-moon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                </svg>
+            </button>
+
+            <button type="button" id="read-aloud-toggle" class="bottom-nav__btn bottom-nav__btn--read-aloud"
+                aria-label="Leer en voz alta" aria-pressed="false">
+                <svg class="bottom-nav__icon bottom-nav__icon--speaker icon-speaker-idle" viewBox="0 0 24 24" width="24"
+                    height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                </svg>
+
+                <svg class="bottom-nav__icon bottom-nav__icon--stop icon-stop" viewBox="0 0 24 24" width="24"
+                    height="24" aria-hidden="true" fill="currentColor" stroke="none">
+                    <rect x="6" y="6" width="12" height="12" rx="2" />
+                </svg>
+            </button>
+
+            <button type="button" id="font-size-toggle" class="bottom-nav__btn bottom-nav__btn--font-size"
+                aria-label="Ajustar tamaño de letra" aria-pressed="false">
+                <svg class="bottom-nav__icon bottom-nav__icon--font-size" viewBox="0 0 24 24" width="24" height="24"
+                    aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M3 18l5-11 5 11" />
+                    <path d="M4.6 14.5h6.8" />
+                    <path d="M15.5 18l2.5-6 2.5 6" />
+                    <path d="M16.4 16.2h3.2" />
+                </svg>
+            </button>
+
+        </nav>
+    </header>
+
+    <dialog id="font-size-modal" class="font-modal" aria-labelledby="font-modal-title">    
+
+        <div class="font-modal__controls">
+            <button type="button" id="font-size-decrease" class="font-modal__btn" aria-label="Reducir tamaño de letra">
+                A−
+            </button>
+        
+            <button type="button" id="font-size-increase" class="font-modal__btn" aria-label="Aumentar tamaño de letra">
+                A+
+            </button>
+        </div>
+    </dialog>
+
+
+
+
+    <main class="main">
+      
+        <!---->
+        <section class="hero">
+            <h1 class="hero__title">Sophie Scholl</h1>
+            <h2 class="hero__subtitle">David contra Goliat</h2>
+
+        </section>
+
+        <section class="section">
+            <header class="section__header">
+                <h2 class="section__title">Evangelio</h2>
+            </header>
+            <div class="section__text">
+                <p class="section__citation">
+                    Juan 15:13-15
+                </p>
+
+                <p class="section__paragraph">
+                    «El amor más grande que uno puede tener es dar su vida por sus amigos. Ustedes son mis amigos, si
+                    hacen lo que yo les mando. Ya no los llamo siervos, porque el siervo no sabe lo que hace su amo.
+                    Los llamo mis amigos, porque les he dado a conocer todo lo que mi Padre me ha dicho.»
+
+
+                </p>
+
+
+
+            </div>
+
+        </section>
+
+        <section class="section">
+            <header class="section__header">
+                <h2 class="section__title">Semblanza</h2>
+            </header>
+            <div class="section__text">
+                <p class="section__paragraph">
+                    El 22 de febrero de 1943, Sophie Scholl de veintiún años de edad, fue guillotinada junto a su amigo
+                    y hermano por distribuir panfletos que se oponían a la Alemania nazi. Días antes de morir, durante
+                    los interrogatorios, expresó no sentir arrepentimiento y una completa aceptación de las
+                    consecuencias derivadas de su conducta.
+                </p>
+                <p class="section__paragraph">
+                    Meses más tarde, aviones aliados arrojaron sobre Alemania millones de copias de una de las
+                    octavillas que había logrado salir del país, escrita por el mismo grupo de jóvenes. Aunque en un
+                    inicio esto endureció el control del régimen, al terminar la guerra fueron homenajeados y con el
+                    paso del tiempo se convirtieron en la luz que guió al país para reconstruirse moral y
+                    espiritualmente.
+                </p>
+                <p class="section__paragraph">
+                    El grupo de estudiantes que llevaba por nombre la Rosa Blanca, demostró que no importa lo duras que
+                    sean nuestras circustancias, siempre tenemos la libertad de elegir a Dios.
+
+
+                </p>
+                <p class="section__paragraph">
+                    ¿Puede una flor ser más fuerte que una piedra?
+                </p>
+
+
+            </div>
+        </section>
+
+        <section class="section">
+            <header class="section__header">
+                <h2 class="section__title">Citas</h2>
+            </header>
+            <div class="section__text">
+                <p class="section__citation">
+                    Primera
+                </p>
+                <p class="section__paragraph">
+                    «Alguien, después de todo, tenía que empezar. Lo que escribimos y dijimos también lo creen muchos
+                    otros; simplemente no se atreven a expresarse como nosotros lo hicimos.»
+                </p>
+
+                <p class="section__citation">
+                    Segunda
+                </p>
+
+                <p class="section__paragraph">
+                    «El único remedio para un corazón árido es la oración, por pobre e insuficiente que sea. Como hice
+                    aquella noche en Blumberg, seguiré repitiéndolo por ambos: debemos rezar, y rezar el uno por el
+                    otro, y si estuvieras aquí, juntaría mis manos con las tuyas, porque somos pobres hijos, débiles y
+                    pecadores. Oh, Fritz, si ahora mismo no puedo escribir nada más, es solo porque resulta
+                    terriblemente absurdo que un hombre que se ahoga, en lugar de pedir auxilio, se lance a una
+                    disertación científica, filosófica o teológica mientras los siniestros tentáculos de las criaturas
+                    del fondo marino rodean sus brazos y piernas, y las olas rompen sobre él. Es solo porque estoy llena
+                    de miedo —eso y nada más— y siento un anhelo absoluto por Aquel que puede librarme de él.»
+
+                </p>
+
+                <p class="section__citation">
+                    Tercera
+                </p>
+
+                <p class="section__paragraph">
+                    «Un día tan espléndido y soleado, y tengo que irme. Pero cuántos tienen que morir en el campo de
+                    batalla en estos días, cuántas vidas jóvenes y prometedoras... Qué importa mi muerte si con nuestros
+                    actos miles de personas quedan advertidas y alertadas. Entre los estudiantes sin duda habrá una
+                    revuelta.»
+
+                </p>
+
+
+
+
+
+            </div>
+        </section>
+
+        <section class="section section--sources">
+            <header class="section__header">
+                <h2 class="section__title">Fuentes</h2>
+            </header>
+            <div class="section__text">
+                <p class="section__paragraph">
+                    1. Juan 15:13-15. <em>Biblia Dios Habla Hoy con deuterocanónicos</em> (DHH).
+                </p>
+               <p class="section__paragraph">
+                    2. Britannica Editors. <em>Resistance</em>. Encyclopaedia Britannica. <a href="https://www.britannica.com/event/resistance-European-history" target="_blank" rel="noopener noreferrer">https://www.britannica.com/event/resistance-European-history</a>
+                </p>
+                <p class="section__paragraph">
+                    3. <em>Sophie Scholl</em>. Wikiquote. <a href="https://en.wikiquote.org/wiki/Sophie_Scholl" target="_blank" rel="noopener noreferrer">https://en.wikiquote.org/wiki/Sophie_Scholl</a>
+                </p>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
