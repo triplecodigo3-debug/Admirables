@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admirables</title>
+    <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("theme");
+        if (savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        } else if (savedTheme === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (e) {}
+    })();
+  </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+    
+
+    <main class="main">
+        <!---->
+        <section class="index-hero">
+            <h1 class="index-hero__title">Admirables</h1>
+        </section>
+
+        <section class="index-section">
+            <ul class="index-section__list">
+                <li class="index-section__item">
+                    <a href="Santa-Maria-Goretti.html" class="index-section__link index-section__link--active">Santa
+                        María Goretti</a>
+                </li>
+                <li class="index-section__item">
+                    <a href="Sophie-Scholl.html" class="index-section__link index-section__link--active">Sophie
+                        Scholl</a>
+                </li>
+                <!--
+                <li class="index-section__item">
+                    <a href="Sierva-de-Dios-Chiara-Corbella.html" class="index-section__link index-section__link--active">Sierva de Dios Chiara Corbella</a>
+                </li>
+                -->
+            </ul>
+            
+        </section>
+
+
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
